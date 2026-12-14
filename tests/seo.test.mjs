@@ -8,11 +8,11 @@ const html=await readFile(new URL('site/index.html',root),'utf8');
 test('production metadata is indexable and agrees with the canonical domain',async()=>{
  assert.match(html,/<meta name="robots" content="index,follow,max-image-preview:large">/);
  assert.doesNotMatch(html,/noindex/);
- assert.match(html,/<link rel="canonical" href="https:\/\/golfingnaples.com\/">/);
+ assert.match(html,/<link rel="canonical" href="https:\/\/www.golfingnaples.com\/">/);
  assert.equal((html.match(/<h1\b/g)||[]).length,1);
  const robots=await readFile(new URL('site/robots.txt',root),'utf8');
  assert.match(robots,/User-agent: \*\s+Allow: \//);assert.doesNotMatch(robots,/Disallow:\s*\//);
- const sitemap=await readFile(new URL('site/sitemap.xml',root),'utf8');assert.match(sitemap,/<loc>https:\/\/golfingnaples.com\/<\/loc>/);
+ const sitemap=await readFile(new URL('site/sitemap.xml',root),'utf8');assert.match(sitemap,/<loc>https:\/\/www.golfingnaples.com\/<\/loc>/);
 });
 test('organization schema parses and is authorized by the content security policy',async()=>{
  const payload=html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1];

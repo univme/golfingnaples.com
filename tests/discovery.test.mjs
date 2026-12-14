@@ -18,3 +18,13 @@ test('corrupt or blocked storage leaves discovery usable',()=>{
  assert.deepEqual(readSaved({getItem:()=>{throw Error('denied')}},['arrowhead']),[]);
  assert.deepEqual(readSaved({getItem:()=> '["arrowhead","arrowhead","unknown",7]'},['arrowhead']),['arrowhead']);
 });
+test('Marco destination includes on-island and separately labeled gateway courses',()=>{
+ assert.deepEqual(courses.filter(c=>matchesCourse(c,{area:'marco'})).map(c=>c.id),['island-country','hideaway-beach','rookery','hammock-bay']);
+ assert.equal(courses.filter(c=>matchesCourse(c,{area:'marco',access:'Public'})).length,0);
+ assert.equal(courses.filter(c=>matchesCourse(c,{area:'marco',access:'Private'})).length,2);
+});
+test('every source record appears once in rendered HTML with matching access',async()=>{
+ const html=await readFile(new URL('../site/index.html',import.meta.url),'utf8');
+ const cards=[...html.matchAll(/class="course-card" data-id="([^"]+)" data-area="[^"]+" data-setting="[^"]+" data-access="([^"]+)"/g)].map(([,id,access])=>({id,access}));
+ assert.deepEqual(cards,courses.map(({id,access})=>({id,access})));
+});

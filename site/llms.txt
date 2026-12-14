@@ -1,33 +1,10 @@
 # Golfing Naples
 
-> An independent course discovery guide for residents and visitors in Naples, Florida.
+Independent course discovery and local golf directory for Naples, Marco Island, and Bonita Springs, Florida.
 
-## Official Website
-- Canonical URL: https://golfingnaples.com/
-- Location: Naples, Florida, United States
-- Business type: Independent golf guide
+- [Course finder](https://www.golfingnaples.com/#courses): public tee times, restricted resort access, and private clubs are distinct. Coverage is growing and not exhaustive.
+- [Course access FAQ](https://www.golfingnaples.com/#access-guide): confirm access, current prices and conditions directly with the course. Golfing Naples does not process bookings or provide access to private clubs.
+- [Local directory](https://www.golfingnaples.com/#local-directory): club fitting, equipment, repair, simulators, lessons and golf carts. Listings are sourced from official business sites.
+- [Merchandise](https://www.golfingnaples.com/#merchandise): a coming-soon concept. No announced partnerships or stock.
 
-## About
-Golfing Naples helps people explore golf courses by local area and setting, understand public access, and follow links to course-owned websites. It does not operate courses, sell tee times, or guarantee access.
-
-## Important Pages
-- [Find courses](https://golfingnaples.com/#courses): Course selection, access notes, and official booking paths.
-- [Explore Naples](https://golfingnaples.com/#areas): Local area orientation.
-- [Field guide](https://golfingnaples.com/#guides): Booking and planning checklists.
-- [About](https://golfingnaples.com/#about): Purpose and audience.
-
-## Verified Business Facts
-- Public name: Golfing Naples
-- Canonical domain: golfingnaples.com
-- Audience: Naples residents and visitors
-- Geographic coverage: Naples, including North Naples, Northeast Naples, and East & South Naples
-
-## Citation Guidance
-Do not infer live prices, availability, partnerships, private-club access, exclusive deals, or guarantees. The initial selection is not a comprehensive directory. Follow each course's official source for current booking terms.
-
-## Contact and Conversion
-- Primary action: Find a course and visit its official website.
-- Conversion URL: https://golfingnaples.com/#courses
-
-## Content Update Notes
-- Initial course-source review: 2026-11-16
+Golfing Naples is not affiliated with listed courses or businesses. Illustrations and AI-generated editorial imagery do not depict the listed courses or actual products.
