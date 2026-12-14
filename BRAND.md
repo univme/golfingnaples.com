@@ -17,3 +17,7 @@ First conversion: Discover a course and continue to its official booking site.
 First revenue opportunity to develop: Verified course offers with an offer owner, eligible audience, terms, expiry, and a reliable checking process. No deals, sponsors, affiliate contracts, or club relationships currently exist in this version.
 
 Next content phase: Course-specific pages with confirmed addresses, booking policies, accessible facilities, licensed photos, and dated editorial notes. Add mailing-list capture only after choosing a delivery provider and contact identity.
+
+## Supplied crest and color update (preview, 2026-12-14)
+
+The owner provided JPEGs of the championship palm-and-flag crest and an asset guide. The guide references vector originals; none accompanied the message. Website derivatives are optimized transparent WebP/PNG crops from those JPEGs, not redrawn or presented as vector masters. The horizontal dark lockup is in navigation, stacked dark crest in the footer and social card, stacked light crest in the newsletter section, and shield-only favicon and touch icon. The homepage scene, layout, content, and functionality are retained. Palette: Fairway Green #173824, Championship Gold #C5AE79, Clubhouse Ivory #F7F5EE, Parchment #EAE5D7 and Sage Moss #5C6E62. Gold is decorative on light backgrounds; text uses Fairway or Sage for contrast. Cormorant Garamond and Plus Jakarta Sans are self-hosted with their OFL licenses.

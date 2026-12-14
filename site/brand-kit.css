@@ -1,0 +1,53 @@
+@font-face{font-family:"Cormorant Garamond";src:url("assets/fonts/cormorant.woff2") format("woff2");font-style:normal;font-weight:400 700;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("assets/fonts/cormorant-italic.woff2") format("woff2");font-style:italic;font-weight:400 700;font-display:swap}
+@font-face{font-family:"Plus Jakarta Sans";src:url("assets/fonts/plus-jakarta.woff2") format("woff2");font-style:normal;font-weight:400 700;font-display:swap}
+.edition{
+ --color-fairway-green:#173824;--color-championship-gold:#c5ae79;
+ --color-clubhouse-ivory:#f7f5ee;--color-parchment:#eae5d7;--color-sage-moss:#5c6e62;
+ --pine:var(--color-fairway-green);--pine-ink:var(--color-fairway-green);--paper:var(--color-clubhouse-ivory);
+ --green:var(--color-fairway-green);--ink:var(--color-fairway-green);--cream:var(--paper);
+ --muted:var(--color-sage-moss);--line:#c9cabe;--gold:var(--color-championship-gold);
+ --serif:"Cormorant Garamond",Georgia,serif;--sans:"Plus Jakarta Sans","DM Sans",Arial,sans-serif;
+}
+.edition .utility{background:#10291b;color:#f7f5ee;border-bottom:1px solid #c5ae7970}
+.edition header{background:var(--green);color:var(--paper);min-height:102px;padding:7px 5.5%;border-bottom:1px solid var(--gold)}
+.edition .brand-nav{display:block;line-height:0;flex:none}
+.edition .brand-nav img{width:clamp(165px,16vw,218px);height:auto;display:block}
+.edition header nav a{color:var(--paper);text-underline-offset:5px}
+.edition header nav a:hover{color:#f0dab2}
+.edition header .saved-button{border-color:#c5ae79a6;color:var(--paper)}
+.edition header .saved-button[aria-pressed=true]{background:var(--paper);border-color:var(--paper);color:var(--green)}
+.edition header a:focus-visible,.edition header button:focus-visible,.edition footer a:focus-visible,.edition footer button:focus-visible,.edition .hero a:focus-visible,.edition .destinations button:focus-visible,.edition .collection a:focus-visible{outline-color:#f7d895}
+.edition .hero-shade{background:linear-gradient(90deg,#0b2317f2 0%,#10271bbe 32%,#10271b40 68%,#10271b13 100%),linear-gradient(0deg,#10271bbc,transparent 25%)}
+.edition .hero h1{color:var(--paper);font-weight:600;letter-spacing:-.047em;line-height:.79}
+.edition .hero h1 em{color:#f0dab2;font-weight:500}
+.edition-kicker span{background:var(--gold)}
+.edition .button.cream{background:var(--paper);color:var(--green);border:1px solid var(--paper);font-weight:700}
+.edition .button.cream:hover{background:#ead9ae;border-color:#ead9ae}
+.edition .search-bar,.edition .local,.edition .about{background:var(--color-parchment)}
+.edition .directory,.edition .access-guide{background:var(--paper)}
+.edition .course-card{background:#fbf9f2;border-color:#d2cabb}
+.edition .badge[data-kind="Public"]{background:var(--paper);color:var(--green)}
+.edition .badge[data-kind="Private"]{background:var(--green);color:var(--paper)}
+.edition .badge[data-kind="Restricted"]{background:#e8d7ad;color:#293723}
+.edition .filter-tabs button[aria-pressed=true]{color:var(--paper);border-color:var(--green)}
+.edition .destinations h2,.edition .collection h2{color:var(--paper)}
+.edition .destinations .eyebrow,.edition .collection .eyebrow,.edition .value-band .eyebrow{color:#efdbac}
+.edition .collection{background:#203b2a}
+.edition .local-rows h3,.edition .course-copy h3,.edition .section-heading h2{font-weight:600}
+.edition .brand-light-bookplate{width:116px;height:auto;display:block;margin:0 auto 20px}
+.edition footer{background:var(--green);color:var(--paper);border-top:1px solid var(--gold)}
+.edition footer a,.edition .footer-bottom{color:var(--paper)}
+.edition .footer-bottom{border-top-color:#c5ae7980}
+.edition .brand-footer{display:block;line-height:0}
+.edition .brand-footer img{display:block;width:125px;height:auto}
+@media(max-width:700px){
+ .edition header{padding:6px 5%;min-height:0;row-gap:4px}
+ .edition header nav{border-top-color:#c5ae7970}
+ .edition header .saved-button{padding:8px;gap:4px}
+ .edition .hero-shade{background:linear-gradient(90deg,#0d2218e8 0%,#142b20a9 47%,#142b2049 100%),linear-gradient(0deg,#0d2418ca,transparent 38%)}
+}
+@media(max-width:360px){.edition .brand-nav img{width:160px}.edition header .saved-button{font-size:10px;padding:8px 5px}.edition header .saved-button b{padding-left:5px}}
+
+/* Use an ink variant for copy on Parchment; kit Sage is used on Ivory. */
+.edition .local,.edition .about,.edition .search-bar{--muted:#45584b}

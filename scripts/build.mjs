@@ -1,7 +1,7 @@
 import { cp, rm, readFile, access, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../', import.meta.url));
-for (const file of ['index.html','styles.css','app.js','model.js','robots.txt','sitemap.xml','llms.txt','assets/social.jpg','edition.css','assets/edition-social.jpg','assets/clubhouse-dawn.webp','assets/clubhouse-dawn-mobile.webp','assets/collection-still.webp']) await access(`${root}/site/${file}`);
+for (const file of ['index.html','styles.css','app.js','model.js','robots.txt','sitemap.xml','llms.txt','assets/social.jpg','edition.css','assets/edition-social.jpg','assets/clubhouse-dawn.webp','assets/clubhouse-dawn-mobile.webp','assets/collection-still.webp','brand-kit.css','assets/brand/horizontal-dark.webp','assets/brand/stacked-dark.webp','assets/brand/stacked-light.webp','assets/brand/favicon.png','assets/brand/touch-icon.png','assets/brand/social.jpg','assets/fonts/cormorant.woff2','assets/fonts/cormorant-italic.woff2','assets/fonts/plus-jakarta.woff2']) await access(`${root}/site/${file}`);
 JSON.parse(await readFile(`${root}/vercel.json`,'utf8'));
 await rm(`${root}/dist`,{recursive:true,force:true});
 await cp(`${root}/site`,`${root}/dist`,{recursive:true});
