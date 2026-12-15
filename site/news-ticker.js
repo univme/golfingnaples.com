@@ -6,6 +6,7 @@
   const time = section.querySelector('time');
   const count = section.querySelector('[data-news-count]');
   const controls = section.querySelector('.newswire-controls');
+  const teaser = document.querySelector('[data-news-teaser]');
   const play = section.querySelector('[data-news-play]');
   const status = section.querySelector('[data-news-status]');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -45,6 +46,7 @@
   }).then(payload => {
     items = Array.isArray(payload.items) ? payload.items.filter(valid).slice(0,8) : [];
     if (!items.length) return;
+    if (teaser) teaser.textContent = items[0].title;
     render();
     if (items.length === 1) return;
     controls.hidden = false;

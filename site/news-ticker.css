@@ -22,3 +22,18 @@
 @media(max-width:690px){.newswire-inner{grid-template-columns:1fr;row-gap:15px}.newswire-card{padding:15px 14px 10px}.newswire-attrib{margin:0}}
 .newswire-headline{height:calc(31px + 3 * clamp(23px,3.5vw,40px))}
 .newswire-headline a{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
+
+.edition .wire-strip{background:#173824;border-top:1px solid #bda46e;border-bottom:1px solid #bbab7c}
+.edition .wire-strip-link{color:#fff8e8;width:min(90%,1240px);margin:auto;display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;align-items:center;gap:clamp(10px,2.2vw,36px);min-height:58px;padding:8px 0;text-decoration:none}
+.wire-strip-kicker{color:#f3dba1;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;display:inline-flex;align-items:center;gap:9px}
+.wire-strip-kicker span{width:7px;height:7px;border-radius:50%;background:#e5cb89;box-shadow:0 0 0 3px #e5cb8927}
+.wire-strip-headline{font:500 clamp(20px,2.2vw,28px)/1.1 var(--serif);overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.wire-strip-cta{font-size:11px;font-weight:700;white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
+.wire-strip-cta span{margin-left:5px}
+.wire-strip-link:hover .wire-strip-headline{color:#f3dba1}
+.edition .wire-strip-link:focus-visible{outline:2px solid #f0d388;outline-offset:-2px}
+@media(max-width:600px){
+ .edition .wire-strip-link{grid-template-columns:minmax(0,1fr) max-content;column-gap:13px;row-gap:7px;padding:11px 0 13px}
+ .wire-strip-headline{grid-column:1/-1;grid-row:2}
+ .wire-strip-cta{grid-column:2;grid-row:1}
+}
