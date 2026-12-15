@@ -1,0 +1,25 @@
+body.edition::before{content:'';position:absolute;top:0;left:0;right:0;height:162px;z-index:2;background:linear-gradient(#0d1e18ed 0%,#0d1e18a1 46%,transparent);pointer-events:none}
+body.edition header{position:absolute;inset:0 0 auto;z-index:5;background:transparent;border-bottom:1px solid #fff3df3b;padding:8px 4.7%;min-height:84px}
+body.edition header nav a,body.edition header .saved-button{color:#fff8e9}
+body.edition .hero{height:91svh;min-height:670px;max-height:1050px;display:grid;place-items:center;text-align:center}
+body.edition .hero .hero-content{z-index:1;max-width:none;width:100%;padding:70px 18px 0;margin:0;text-align:center;display:flex;flex-direction:column;align-items:center}
+body.edition .hero .hero-content .eyebrow{margin:0 0 24px;color:#f2deb0;font-size:11px;letter-spacing:.27em}
+body.edition .hero h1{font-size:clamp(84px,10.3vw,158px);margin:0 0 24px;letter-spacing:-.055em;line-height:.80;color:#fff9ed}
+body.edition .hero h1 em{color:#f2dfb5}
+body.edition .hero .hero-content>p:not(.eyebrow){font-size:clamp(15px,1.45vw,19px);max-width:530px;margin:0 0 31px;color:#fff9ee}
+body.edition .hero .hero-shade{background:linear-gradient(180deg,#0e201d13 6%,#121e1e50 26%,#07140cd9 100%),radial-gradient(ellipse at 50% 54%,#101d1570 0%,#101d1512 70%)}
+body.edition .hero .hero-actions{justify-content:center}
+body.edition .hero .hero-actions .button{border:1px solid #fff3db91;color:#fff8ea;background:#10281d88;box-shadow:none;min-height:50px}
+body.edition .hero .hero-actions .button span:last-child{margin-left:16px}
+body.edition .hero .editorial-photo-credit{bottom:17px}
+body.edition .directory.section{padding-top:42px}
+@media(max-width:700px){
+ body.edition header{padding:5px 6%;background:#122d2288;border:0}
+ body.edition header nav{justify-content:space-between;gap:2px 10px}
+ body.edition .hero{height:94svh;min-height:680px}
+ body.edition .hero .hero-content{padding-top:112px}
+ body.edition .hero h1{font-size:clamp(60px,16.5vw,110px)}
+ body.edition .hero .hero-content .eyebrow{font-size:8px;letter-spacing:.24em}
+ body.edition .hero .hero-content>p:not(.eyebrow){max-width:275px}
+ body.edition .hero .editorial-photo-credit{bottom:14px}
+}
