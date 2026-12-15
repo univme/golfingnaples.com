@@ -25,3 +25,7 @@ The owner provided JPEGs of the championship palm-and-flag crest and an asset gu
 ### Fairway editorial hero
 
 The actual Naples image is **Naples Beach Hotel & Golf Club** (December 19, 2009) by David Balmer, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Naples_Beach_Hotel_%5E_Golf_Club_-_panoramio.jpg) under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Visible photo credit and links accompany both crops. Derivatives: 1920×1080 wide image; 720×826 focal crop; both are color-graded and WebP-encoded with source metadata stripped. It is labeled as archival photography and not presented as current conditions or a currently bookable venue.
+
+### Gulf Coast at first light hero (preview)
+
+The new preview uses an original generated scene of a fictional Southwest Florida fairway; it is not imagery of a listed course. Desktop uses a widescreen expansion of the approved square composition and mobile uses its original composition in a tall crop. This image is visibly labeled as AI-generated. The prior licensed archival photo remains in the repository with its attribution above. Motion is a single desktop camera push; mobile and reduced-motion retain a still.
