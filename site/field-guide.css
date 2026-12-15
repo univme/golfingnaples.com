@@ -33,3 +33,5 @@
 .edition .value-band a:focus-visible{outline:2px solid #f3dba1;outline-offset:4px}
 @media(max-width:850px){.edition .value-band{grid-template-columns:1fr}.shot-shapes-card{width:min(100%,550px);max-width:100%}}
 @media(max-width:420px){.shot-shapes-card{gap:11px}.shot-shapes-card p:not(.eyebrow){font-size:12px}.value-band-actions{row-gap:9px}}
+.edition .practice-guide-position{background:#f7f5ee}
+.practice-next{display:inline-block;margin-top:7px;color:#173824;font-weight:700;font-size:13px;text-decoration:underline;text-underline-offset:4px}
