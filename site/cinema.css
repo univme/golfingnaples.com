@@ -23,3 +23,13 @@ body.edition .directory.section{padding-top:42px}
  body.edition .hero .hero-content>p:not(.eyebrow){max-width:275px}
  body.edition .hero .editorial-photo-credit{bottom:14px}
 }
+
+/* One quiet push on the original photograph, never the headline or controls. */
+@keyframes fairway-push{
+ from{transform:scale(1)}
+ to{transform:scale(1.045)}
+}
+@media(min-width:701px) and (prefers-reduced-motion:no-preference){
+ body.edition .hero .edition-hero-image{overflow:hidden}
+ body.edition .hero .edition-hero-image img{transform-origin:53% 52%;animation:fairway-push 4.6s cubic-bezier(.25,.46,.45,.94) both}
+}

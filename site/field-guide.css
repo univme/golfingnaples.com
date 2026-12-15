@@ -1,0 +1,18 @@
+.edition .practice-guide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.88fr);align-items:center;gap:clamp(28px,7vw,104px);background:#eae5d7;color:#173824;border-block:1px solid #b9b89f}
+.practice-guide-intro{min-width:0}
+.edition .practice-guide .eyebrow{color:#526752}
+.edition .practice-guide h2{font:600 clamp(55px,8.3vw,126px)/.83 var(--serif);letter-spacing:-.048em;margin:17px 0 25px;color:#173824}
+.practice-guide h2 em{font-weight:inherit;color:#4c604e}
+.practice-guide-intro>p:not(.eyebrow){max-width:470px;line-height:1.55}
+.practice-guide ol{list-style:none;counter-reset:field;display:grid;gap:11px;padding:0;margin:21px 0 24px;max-width:520px}
+.practice-guide li{counter-increment:field;display:grid;grid-template-columns:1fr;align-items:baseline;position:relative;padding:8px 0 9px 40px;border-top:1px solid #bfbba6;line-height:1.52;font-size:14px}
+.practice-guide li::before{content:"0" counter(field);position:absolute;left:0;top:10px;color:#526752;font-size:10px;font-weight:700;letter-spacing:.11em}
+.practice-guide-figure{min-width:0}
+.practice-guide-sheet{margin:0;min-width:0;max-width:500px}
+.practice-guide-sheet a{display:block;background:#f7f5ee;box-shadow:0 13px 35px #172a2133}
+.practice-guide-sheet img{display:block;width:100%;height:auto}
+.practice-guide-sheet figcaption,.practice-guide .practice-credit{color:#45584b;font-size:11px}
+.practice-guide-sheet figcaption{margin-top:13px;letter-spacing:.08em}
+.practice-credit a,.practice-jump{text-decoration:underline;text-underline-offset:4px}
+.practice-jump{display:inline-block;margin:14px 0 0 16px;color:inherit;font-size:14px}
+@media(max-width:760px){.edition .practice-guide{grid-template-columns:1fr}.practice-jump{margin-left:0;display:block}.practice-guide-sheet{max-width:440px}}
