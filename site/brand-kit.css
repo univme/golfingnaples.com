@@ -102,3 +102,7 @@
  .editorial-photo-credit{left:6%;right:6%;bottom:13px;text-align:left;font-size:9px}
  .credit-changes{display:block}
 }
+
+.edition .investment-inquiries{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 15px;border-top:1px solid #d6c59745;padding:14px 0;color:#e0e4d7;font-size:12px}
+.edition .investment-inquiries a{color:#f0dcaa;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.edition .investment-inquiries a:focus-visible{outline:2px solid #f0dcaa;outline-offset:3px}
