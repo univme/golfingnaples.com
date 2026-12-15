@@ -51,3 +51,54 @@
 
 /* Use an ink variant for copy on Parchment; kit Sage is used on Ivory. */
 .edition .local,.edition .about,.edition .search-bar{--muted:#45584b}
+
+/* Fairway editorial: one real image, simpler masthead, and course entries that read like a directory. */
+.edition header{min-height:89px;border-bottom-color:#c5ae7968}
+.edition .brand-nav img{width:clamp(163px,15vw,191px)}
+.edition .hero{background:#183726;min-height:clamp(590px,76svh,850px);align-items:flex-end}
+.editorial-photo{margin:0;position:absolute;inset:0;z-index:-2}
+.edition .edition-hero-image,.edition .edition-hero-image img{object-position:center 49%}
+.edition .hero-shade{background:linear-gradient(90deg,#10261de3 0%,#10261d90 36%,#10261d0f 67%),linear-gradient(0deg,#0c2119f5 0%,#0c211990 22%,transparent 66%)}
+.edition .hero-content{width:min(760px,100%);padding:72px 0 98px;margin-left:7.5%}
+.edition .hero .editorial-place{font-size:11px;color:#ecd5a3;letter-spacing:.18em;margin:0 0 14px;line-height:1.5;font-weight:600}
+.edition .hero h1{font-size:clamp(84px,10vw,151px);line-height:.81;letter-spacing:-.055em;font-weight:500;margin:0 0 25px}
+.edition .hero h1 em{color:#e4cca0;font-weight:500}
+.edition .hero-content>p:not(.eyebrow){max-width:440px;font-size:clamp(14px,1.25vw,17px);line-height:1.65;margin-bottom:24px}
+.edition .hero-actions .button{gap:26px;min-height:48px;padding:10px 17px}
+.editorial-photo-credit{position:absolute;z-index:2;bottom:20px;right:5.5%;left:7.5%;font-size:10px;line-height:1.6;text-align:right;color:#fcf1d9}
+.editorial-photo-credit a{text-decoration:underline;text-underline-offset:3px}
+.edition .hero-shade{z-index:-3}
+.edition .editorial-photo{z-index:auto}
+.edition .edition-hero-image,.edition .edition-hero-image img{z-index:-4}
+.edition .hero-content{z-index:1}
+.edition .directory.section{padding-top:clamp(46px,6vw,88px)}
+.edition .section-heading h2{font-size:clamp(47px,5.6vw,85px);line-height:.95}
+.edition .section-heading>p a{text-decoration:underline;text-underline-offset:3px}
+.edition .course-grid{gap:0 32px}
+.edition .course-card{border:0;border-top:1px solid #aeb8a9;background:transparent;padding:12px 0 24px}
+.edition .course-art{height:46px}
+.edition .course-art .badge{top:8px;left:0;border:1px solid #adbaa9;font-size:10px;font-weight:700;padding:2px 7px}
+.edition .course-art .badge[data-kind="Restricted"]{border-color:#c8b27e}
+.edition .course-art .badge[data-kind="Private"]{border-color:var(--green)}
+.edition .course-art .save-icon{top:0;right:2px;border:1px solid #adbaa9;width:44px;height:44px;background:transparent}
+.edition .course-art .save-icon[aria-pressed=true]{background:var(--green);border-color:var(--green)}
+.edition .course-copy{padding:0}
+.edition .course-copy .eyebrow{margin-bottom:9px;font-size:9px}
+.edition .course-copy h3{font-size:clamp(27px,2.4vw,39px);min-height:0;margin-bottom:12px}
+.edition .course-copy>p:not(.eyebrow){margin-bottom:15px}
+.edition .course-link{min-height:44px;align-items:center;padding:9px 0}
+@media(max-width:970px){.edition .hero-content{width:min(640px,88%);margin-left:6%}.editorial-photo-credit{right:6%}}
+@media(max-width:700px){
+ .edition header{padding:5px 5%;row-gap:4px;min-height:0}
+ .edition nav{justify-content:space-between;font-size:11px;gap:1px 10px}
+ .edition nav a{min-height:40px}
+ .edition .hero{min-height:clamp(525px,82svh,700px)}
+ .edition .edition-hero-image,.edition .edition-hero-image img{object-position:center}
+ .edition .hero-shade{background:linear-gradient(0deg,#0c2219fa 0%,#0c2219df 24%,#0c221986 60%,#0c22191f 100%)}
+ .edition .hero-content{width:88%;padding:74px 0 88px}
+ .edition .hero h1{font-size:clamp(61px,15.7vw,100px);margin-bottom:20px}
+ .edition .hero-content>p:not(.eyebrow){max-width:96%;margin-bottom:20px}
+ .edition .hero .editorial-place{font-size:9px}
+ .editorial-photo-credit{left:6%;right:6%;bottom:13px;text-align:left;font-size:9px}
+ .credit-changes{display:block}
+}
